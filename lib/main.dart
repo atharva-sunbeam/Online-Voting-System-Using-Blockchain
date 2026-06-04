@@ -34,7 +34,7 @@ void main() async {
   // await Firebase.initializeApp(); // Initialize Firebase
   await Firebase.initializeApp(
     options: FirebaseOptions(
-        apiKey: 'AIzaSyDJn73S18XhR2mAhsJh6ihY-d9Dibukw8Y',  // From your config
+        apiKey: 'Your API Key',  // From your config
         authDomain: 'mech-it.firebaseapp.com',            // This should be retrieved from Firebase Console
         projectId: 'mech-it',
         storageBucket: 'mech-it.appspot.com',
